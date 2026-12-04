@@ -3,7 +3,7 @@
 <p>I'm Josué Soto, a Bachelor's degree graduate in Software Engineering, emerging technologies, always seeking to expand my knowledge and skills. Learning and Growing, Building in communities and teams.</p>
 
 <ul style="list-style-type: none; padding: 0;">
-  <li>I'm Software engineer, Blockchain dev, open-source software contributor, maintainer project, software architecture, backend and  REST API development, systems thinking, databases and data architecture.</li>
+  <li>I'm Software engineer, blockchain dev, open-source software contributor, maintainer project, software architecture, backend and  REST API development, systems thinking, databases and data architecture.</li>
     <li>Self-taught & problem-solving - Data Engineer.</li>
     <li>Full-cycle software development - Design pattern Software Engineering.</li>
     <li>Hackathon Participant - Networking - DevOps.</li>
